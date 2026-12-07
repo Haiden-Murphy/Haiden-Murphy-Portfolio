@@ -35,3 +35,137 @@ img {
     max-width: 100%;
     display: block;
 }
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.site-header {
+    position: relative;
+    background-color: #F8F6F0;
+    z-index: 10;
+}
+
+/* Main navbar layout */
+
+.navbar {
+    min-height: 90px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Logo and name */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.brand-logo {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #FF7770;
+    border-radius: 14px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+
+    transform: rotate(-7deg);
+    transition: transform 0.3s ease;
+}
+
+.brand:hover .brand-logo {
+    transform: rotate(8deg) scale(1.1);
+}
+
+.brand-name {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+
+/* Main navigation links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #FF7770;
+}
+
+
+/* Social media links */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 37px;
+    height: 37px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1.5px solid #252525;
+    border-radius: 50%;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: all 0.25s ease;
+}
+
+.social-links a:hover {
+    background-color: #F6D65B;
+    transform: translateY(-4px) rotate(-8deg);
+}
+
+
+/* Decorative navbar edge */
+
+.navbar-drip {
+    position: absolute;
+    bottom: -13px;
+    left: 0;
+
+    width: 100%;
+    height: 14px;
+
+    background-color: #FF7770;
+
+    border-radius: 0 0 45% 35% / 0 0 80% 60%;
+}
+

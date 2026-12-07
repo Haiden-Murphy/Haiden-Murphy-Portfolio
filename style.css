@@ -388,3 +388,73 @@ img {
 }
 
 
+/* =================================
+   LOAD MORE BUTTON
+================================= */
+
+.load-more-button {
+    grid-column: 2;
+    justify-self: center;
+
+    margin-top: 25px;
+    padding: 13px 28px;
+
+    background-color: #F6D65B;
+    border: 2px solid #252525;
+    border-radius: 12px;
+
+    color: #252525;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.load-more-button:hover {
+    background-color: #83CDBB;
+    transform: translateY(-4px);
+}
+
+
+/* =================================
+   RESPONSIVE GALLERY
+================================= */
+
+@media (max-width: 850px) {
+
+    .gallery-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .gallery-sidebar h3 {
+        width: 100%;
+    }
+
+    .load-more-button {
+        grid-column: 1;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .artwork-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery-heading h2 {
+        font-size: 38px;
+    }
+
+}
+
+

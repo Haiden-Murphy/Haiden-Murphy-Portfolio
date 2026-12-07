@@ -458,3 +458,147 @@ img {
 }
 
 
+/* =================================
+   ARTWORK LIGHTBOX
+================================= */
+
+.lightbox[hidden] {
+    display: none !important;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    background-color: rgba(37, 37, 37, 0.92);
+}
+
+.lightbox-content {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1100px;
+    max-height: 90vh;
+}
+
+/* Artwork image */
+
+.lightbox-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    max-width: 85%;
+    max-height: 85vh;
+}
+
+.lightbox-image-container img {
+    max-width: 100%;
+    max-height: 75vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border: 2px solid #F8F6F0;
+    border-radius: 8px;
+}
+
+/* Artwork title */
+
+.lightbox-caption {
+    padding-top: 15px;
+    color: #F8F6F0;
+    text-align: center;
+}
+
+.lightbox-caption h2 {
+    font-size: 22px;
+}
+
+/* Close button */
+
+.lightbox-close {
+    position: absolute;
+    top: -35px;
+    right: 0;
+
+    background: none;
+    border: none;
+
+    color: #F8F6F0;
+    font-size: 38px;
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.lightbox-close:hover {
+    transform: rotate(90deg);
+}
+
+/* Previous and next buttons */
+
+.lightbox-arrow {
+    flex-shrink: 0;
+
+    width: 45px;
+    height: 45px;
+
+    background-color: #83CDBB;
+    border: 2px solid #252525;
+    border-radius: 50%;
+
+    color: #252525;
+    font-size: 18px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lightbox-arrow:hover {
+    background-color: #F6D65B;
+    transform: scale(1.1);
+}
+
+/* Smaller screens */
+
+@media (max-width: 550px) {
+
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox-content {
+        gap: 8px;
+    }
+
+    .lightbox-image-container {
+        max-width: calc(100% - 90px);
+    }
+
+    .lightbox-image-container img {
+        max-height: 70vh;
+    }
+
+    .lightbox-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+}
+

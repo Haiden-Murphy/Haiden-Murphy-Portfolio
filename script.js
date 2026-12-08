@@ -213,3 +213,7 @@ document.addEventListener('keydown', event => {
 
 // Initial gallery display
 updateGallery();
+
+// Automatically update footer copyright year
+document.getElementById("copyright-year").textContent =
+    new Date().getFullYear();

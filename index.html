@@ -20,12 +20,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="tailwind.css">
+    
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 
-<body>
+<body id="top">
 
     <!-- ================================
          NAVIGATION BAR
@@ -63,7 +65,7 @@
                 <li class="nav-divider">|</li>
 
                 <li>
-                    <a href="store.html">Store</a>
+                    <a href="contact.html">Contact</a>
                 </li>
 
             </ul>
@@ -89,7 +91,73 @@
         </nav>
 
         <!-- Decorative dripping navbar edge -->
-        <div class="navbar-drip"></div>
+        
+        
+        
+        <svg class="navbar-drip" viewBox="0 0 1440 55" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+        <!-- Filled dripping shape -->
+        <path d="
+            M 0 0
+            H 1440
+            V 8
+            C 1390 14, 1380 8, 1340 15
+            C 1300 22, 1310 42, 1270 39
+            C 1230 36, 1240 13, 1200 15
+            C 1160 17, 1170 27, 1130 25
+            C 1090 23, 1090 11, 1050 16
+            C 1010 21, 1030 47, 990 44
+            C 950 41, 960 15, 920 17
+            C 880 19, 890 30, 850 27
+            C 810 24, 810 10, 770 14
+            C 730 18, 740 42, 700 39
+            C 660 36, 670 13, 630 16
+            C 590 19, 600 29, 560 26
+            C 520 23, 520 10, 480 15
+            C 440 20, 450 46, 410 43
+            C 370 40, 380 14, 340 17
+            C 300 20, 310 32, 270 28
+            C 230 24, 230 10, 190 15
+            C 150 20, 160 40, 120 36
+            C 80 32, 90 13, 50 16
+            C 25 18, 15 13, 0 15
+            Z"
+            fill="var(--nav-drip)"
+        />
+
+        <!-- Outline along the bottom edge only -->
+        <path d="
+            M 1440 8
+            C 1390 14, 1380 8, 1340 15
+            C 1300 22, 1310 42, 1270 39
+            C 1230 36, 1240 13, 1200 15
+            C 1160 17, 1170 27, 1130 25
+            C 1090 23, 1090 11, 1050 16
+            C 1010 21, 1030 47, 990 44
+            C 950 41, 960 15, 920 17
+            C 880 19, 890 30, 850 27
+            C 810 24, 810 10, 770 14
+            C 730 18, 740 42, 700 39
+            C 660 36, 670 13, 630 16
+            C 590 19, 600 29, 560 26
+            C 520 23, 520 10, 480 15
+            C 440 20, 450 46, 410 43
+            C 370 40, 380 14, 340 17
+            C 300 20, 310 32, 270 28
+            C 230 24, 230 10, 190 15
+            C 150 20, 160 40, 120 36
+            C 80 32, 90 13, 50 16
+            C 25 18, 15 13, 0 15"
+            fill="none"
+            stroke="var(--nav-border)"
+            stroke-width="5"
+            stroke-linejoin="round"
+        />
+
+    </svg>
+
+
+
 
     </header>
 
@@ -105,15 +173,15 @@
     
             <div class="intro-content">
     
-                <p class="intro-label">WELCOME TO MY PORTFOLIO</p>
+                <p class="intro-label">WELCOME TO MY ART PORTFOLIO</p>
     
-                <h1>
+                <h1 class="font-heading">
                     Hey, I'm Haiden!
                     <span>Welcome to my creative space.</span>
                 </h1>
     
-                <p class="intro-description">
-                    A collection of digital art, illustrations, experiments,
+                <p class="intro-description font-body">
+                    Here is a collection of digital art, illustrations, experiments,
                     and other things I've made along the way.
                 </p>
     
@@ -123,10 +191,8 @@
     
             </div>
     
-            <div class="intro-decoration">
-                <span class="decoration-star">✳</span>
-                <span class="decoration-circle"></span>
-                <span class="decoration-sparkle">✦</span>
+            <div class="intro-image">
+                <img src="images/Me.jpg" alt="photo of a cool guy">
             </div>
     
         </section>
@@ -156,11 +222,11 @@
                     </button>
                 
                     <button class="filter-button" data-filter="new">
-                        New Stuff
+                        Recent Stuff
                     </button>
                 
                     <button class="filter-button" data-filter="old">
-                        Old Stuff
+                        Older Stuff
                     </button>
                 
                 </aside>
@@ -172,17 +238,37 @@
                     <div class="artwork-item" data-category="new">
                         <img src="images/BatmanArt.png" alt="Batman artwork">
                     </div>
+
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/FishGuyArt.png" alt="Fish Guy Art">
+                    </div>
+
+                    <div class="artwork-item" data-category="new">
+                        <img src="images/TraggArt.png" alt="Tragg artwork 1">
+                    </div>
+
+                    <div class="artwork-item" data-category="new">
+                        <img src="images/BetaBillArt1.png" alt="Beta Bill artwork 1">
+                    </div>
                 
                     <div class="artwork-item" data-category="new">
                         <img src="images/BerserkArt.png" alt="Berserk artwork">
                     </div>
-                
-                    <div class="artwork-item" data-category="new">
-                        <img src="images/BerserkArtOut.png" alt="Berserk alternate artwork">
+
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/SentryArt.png" alt="Sentry artwork">
                     </div>
                 
                     <div class="artwork-item" data-category="new">
-                        <img src="images/BetaBillArt1.png" alt="Beta Bill artwork 1">
+                        <img src="images/ManThingArt.png" alt="Man-Thing artwork">
+                    </div>
+
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/BlenderArt.png" alt="Blender Dougnut Art">
+                    </div>
+
+                    <div class="artwork-item" data-category="new">
+                        <img src="images/ThraggArt2.png" alt="Thragg artwork 2">
                     </div>
                 
                     <div class="artwork-item" data-category="new">
@@ -191,6 +277,10 @@
                 
                     <div class="artwork-item" data-category="new">
                         <img src="images/BetaBillArt3.png" alt="Beta Bill artwork 3">
+                    </div>
+
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/CorusantArt.png" alt="Starwars Pixel Art">
                     </div>
                 
                     <div class="artwork-item" data-category="old">
@@ -216,17 +306,17 @@
                     <div class="artwork-item" data-category="new">
                         <img src="images/Invincible2.png" alt="Invincible artwork 2">
                     </div>
+
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/LilGuyArt2.png" alt="Lil Guy 2">
+                    </div>
                 
                     <div class="artwork-item" data-category="new">
                         <img src="images/InvincibleLandscapeArt.png" alt="Invincible landscape artwork">
                     </div>
                 
-                    <div class="artwork-item" data-category="new">
-                        <img src="images/LilGuyArt.png" alt="Little character artwork">
-                    </div>
-                
-                    <div class="artwork-item" data-category="new">
-                        <img src="images/ManThingArt.png" alt="Man-Thing artwork">
+                    <div class="artwork-item" data-category="old">
+                        <img src="images/LilGuyArt.png" alt="Lil Guy 1">
                     </div>
                 
                     <div class="artwork-item" data-category="new">
@@ -246,15 +336,7 @@
                     </div>
                 
                     <div class="artwork-item" data-category="old">
-                        <img src="images/SentryArt.png" alt="Sentry artwork">
-                    </div>
-                
-                    <div class="artwork-item" data-category="old">
                         <img src="images/SuperManArt.png" alt="Superman artwork">
-                    </div>
-                
-                    <div class="artwork-item" data-category="new">
-                        <img src="images/TraggArt.png" alt="Tragg artwork">
                     </div>
                 
                     <div class="artwork-item" data-category="old">
@@ -307,7 +389,47 @@
     
     </main>
 
+
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <a href="index.html" class="footer-brand">Haiden Murphy<span>!</span></a>
+                <p>
+                    A little corner of the internet for my art,
+                    experiments, and creative projects.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <a href="mailto:your-email@example.com">Send me an email ↗</a>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/"
+                    target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                    <a href="https://github.com/"
+                    target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="copyright-year"></span> Haiden Murphy. All rights reserved.</p>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+
     <script src="script.js"></script>
+
     
 </body>
 </html>

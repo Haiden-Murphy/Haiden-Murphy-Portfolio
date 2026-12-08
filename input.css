@@ -1,0 +1,49 @@
+
+@import "tailwindcss";
+
+/* Light mode — default */
+:root {
+    color-scheme: light;
+
+    --page-background: #F8F6F0;
+    --page-text: #252525;
+    --surface: #FFFFFF;
+    --accent: #83CDBB;
+
+    --nav-background: #70A88A;
+    --nav-text: #252D29;
+    --nav-border: #252D29;
+    --nav-drip: #70A88A;
+}
+
+/* Dark mode — follows the visitor's browser preference */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        --page-background: #252525;
+        --page-text: #F8F6F0;
+        --surface: #343434;
+        --accent: #83CDBB;
+
+        --nav-background: #70A88A;
+        --nav-text: #252D29;
+        --nav-border: #252D29;
+        --nav-drip: #70A88A;
+    }
+}
+
+/* Tailwind theme colours */
+@theme {
+    --color-page: var(--page-background);
+    --color-ink: var(--page-text);
+    --color-surface: var(--surface);
+    --color-accent: var(--accent);
+
+    --color-portfolio-coral: #FF7770;
+    --color-portfolio-yellow: #F6D65B;
+    --color-portfolio-lavender: #A99BE8;
+
+    --font-heading: "Fredoka", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+}

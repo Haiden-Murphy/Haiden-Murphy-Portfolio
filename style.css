@@ -280,7 +280,7 @@ img {
 ================================= */
 
 .gallery-section {
-    max-width: 1300px;
+    max-width: 1450px;
     margin: 0 auto;
     padding: 70px 7% 110px;
 }
@@ -317,8 +317,8 @@ img {
 
 .gallery-layout {
     display: grid;
-    grid-template-columns: 170px 1fr;
-    gap: 35px;
+    grid-template-columns: 150px 1fr;
+    gap: 30px;
     align-items: start;
 }
 
